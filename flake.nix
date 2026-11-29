@@ -8,9 +8,9 @@
   outputs = { self, nixpkgs }:
     let
       system = "x86_64-linux";
-      version = "1.24.3b";
+      version = "1.25b";
       download.url = "https://github.com/zen-browser/desktop/releases/download/${version}/zen.linux-x86_64.tar.xz";
-	    download.sha256 = "1q5prb7mm5la1qhbqw699cj56mdap5ny3026sh0jydfqppznrk2d";
+	    download.sha256 = "0crslpkf68xd6aa4y87qcrnhbsjri8xnsdkv16js8c8zhb3kxn9x";
 
       pkgs = import nixpkgs {
         inherit system;
